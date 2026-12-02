@@ -1,0 +1,125 @@
+{
+  "name": "More Foods",
+  "cards": [
+    {
+      "id": "fn01",
+      "fi": "parsakaali",
+      "en": "broccoli",
+      "hint": "parsa (asparagus) + kaali (cabbage) = broccoli, an \"asparagus cabbage\""
+    },
+    {
+      "id": "fn02",
+      "fi": "kaali",
+      "en": "cabbage",
+      "hint": "\"kaa-li\" — close to kale, a cabbage cousin"
+    },
+    {
+      "id": "fn03",
+      "fi": "kukkakaali",
+      "en": "cauliflower",
+      "hint": "kukka (flower) + kaali (cabbage) = a flower cabbage"
+    },
+    {
+      "id": "fn04",
+      "fi": "kurkku",
+      "en": "cucumber / throat",
+      "hint": "\"koork-koo\" — a cucumber stuck in your throat covers both meanings"
+    },
+    {
+      "id": "fn05",
+      "fi": "paprika",
+      "en": "bell pepper",
+      "hint": "\"pah-pri-kah\" — like paprika, but the whole pepper"
+    },
+    {
+      "id": "fn06",
+      "fi": "salaatti",
+      "en": "salad / lettuce",
+      "hint": "\"sah-laat-ti\" — sounds like salad"
+    },
+    {
+      "id": "fn07",
+      "fi": "sieni",
+      "en": "mushroom",
+      "hint": "\"see-eh-ni\" — \"see any\" mushrooms?"
+    },
+    {
+      "id": "fn08",
+      "fi": "valkosipuli",
+      "en": "garlic",
+      "hint": "valko (white) + sipuli (onion) = white onion"
+    },
+    {
+      "id": "fn09",
+      "fi": "herne",
+      "en": "pea",
+      "hint": "\"hair-neh\" — a pea stuck in her hair"
+    },
+    {
+      "id": "fn10",
+      "fi": "papu",
+      "en": "bean",
+      "hint": "\"pah-poo\" — papa eats beans"
+    },
+    {
+      "id": "fn11",
+      "fi": "maissi",
+      "en": "corn",
+      "hint": "\"my-ssi\" — like maize"
+    },
+    {
+      "id": "fn12",
+      "fi": "pinaatti",
+      "en": "spinach",
+      "hint": "\"pi-naat-ti\" — spinach without the s"
+    },
+    {
+      "id": "fn13",
+      "fi": "kurpitsa",
+      "en": "pumpkin",
+      "hint": "\"koor-pit-sah\" — a pumpkin with a pit in it"
+    },
+    {
+      "id": "fn14",
+      "fi": "päärynä",
+      "en": "pear",
+      "hint": "\"pää-rü-nä\" — starts like \"pear\""
+    },
+    {
+      "id": "fn15",
+      "fi": "persikka",
+      "en": "peach",
+      "hint": "\"per-sik-kah\" — a Persian peach"
+    },
+    {
+      "id": "fn16",
+      "fi": "ananas",
+      "en": "pineapple",
+      "hint": "\"ah-nah-nas\" — the word many languages use for pineapple"
+    },
+    {
+      "id": "fn17",
+      "fi": "mustikka",
+      "en": "blueberry / bilberry",
+      "hint": "musta (black) → mustikka, the dark berry"
+    },
+    {
+      "id": "fn18",
+      "fi": "vadelma",
+      "en": "raspberry",
+      "hint": "\"vah-del-mah\" — Velma picks raspberries"
+    },
+    {
+      "id": "fn19",
+      "fi": "puuro",
+      "en": "porridge",
+      "hint": "\"poo-ro\" — pour out the porridge"
+    },
+    {
+      "id": "fn20",
+      "fi": "keitto",
+      "en": "soup",
+      "hint": "\"kayt-to\" — Kate's soup (keittää = to boil)"
+    }
+  ]
+}
