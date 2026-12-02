@@ -1,0 +1,125 @@
+{
+  "name": "Christmas Foods",
+  "cards": [
+    {
+      "id": "xm01",
+      "fi": "luumu",
+      "en": "plum / prune",
+      "hint": "\"loo-moo\" — a plum in the loo"
+    },
+    {
+      "id": "xm02",
+      "fi": "sinappi",
+      "en": "mustard",
+      "hint": "\"si-nap-pi\" — like sinapis, the mustard plant"
+    },
+    {
+      "id": "xm03",
+      "fi": "maku",
+      "en": "flavor / taste",
+      "hint": "\"mah-koo\" — \"ma, cool\" flavor!"
+    },
+    {
+      "id": "xm04",
+      "fi": "sika",
+      "en": "pig",
+      "hint": "\"see-kah\" — \"see, car!\" with a pig driving it"
+    },
+    {
+      "id": "xm05",
+      "fi": "joulukinkku",
+      "en": "Christmas ham",
+      "hint": "joulu (Christmas) + kinkku (ham)"
+    },
+    {
+      "id": "xm06",
+      "fi": "lanttulaatikko",
+      "en": "swede (rutabaga) casserole",
+      "hint": "lanttu (swede) + laatikko (box / casserole)"
+    },
+    {
+      "id": "xm07",
+      "fi": "porkkanalaatikko",
+      "en": "carrot casserole",
+      "hint": "porkkana (carrot) + laatikko (casserole)"
+    },
+    {
+      "id": "xm08",
+      "fi": "perunalaatikko",
+      "en": "potato casserole",
+      "hint": "peruna (potato) + laatikko (casserole)"
+    },
+    {
+      "id": "xm09",
+      "fi": "rosolli",
+      "en": "beetroot salad",
+      "hint": "\"ro-sol-li\" — a rosy salad"
+    },
+    {
+      "id": "xm10",
+      "fi": "graavilohi",
+      "en": "cured salmon",
+      "hint": "graavi (as in gravlax) + lohi (salmon)"
+    },
+    {
+      "id": "xm11",
+      "fi": "silli",
+      "en": "herring",
+      "hint": "\"sil-li\" — a silly little herring"
+    },
+    {
+      "id": "xm12",
+      "fi": "lipeäkala",
+      "en": "lutefisk (lye fish)",
+      "hint": "lipeä (lye) + kala (fish)"
+    },
+    {
+      "id": "xm13",
+      "fi": "joulutorttu",
+      "en": "Christmas star pastry",
+      "hint": "joulu (Christmas) + torttu (tart)"
+    },
+    {
+      "id": "xm14",
+      "fi": "piparkakku",
+      "en": "gingerbread cookie",
+      "hint": "pipar (pepper) + kakku (cake)"
+    },
+    {
+      "id": "xm15",
+      "fi": "glögi",
+      "en": "mulled drink",
+      "hint": "\"glö-gi\" — glögg, warm and spiced"
+    },
+    {
+      "id": "xm16",
+      "fi": "riisipuuro",
+      "en": "rice porridge",
+      "hint": "riisi (rice) + puuro (porridge)"
+    },
+    {
+      "id": "xm17",
+      "fi": "manteli",
+      "en": "almond",
+      "hint": "\"man-te-li\" — an almond on the mantel"
+    },
+    {
+      "id": "xm18",
+      "fi": "rusina",
+      "en": "raisin",
+      "hint": "\"roo-si-na\" — raisin with the vowels shuffled"
+    },
+    {
+      "id": "xm19",
+      "fi": "taateli",
+      "en": "date (fruit)",
+      "hint": "\"taa-te-li\" — a date, said like \"date-ly\""
+    },
+    {
+      "id": "xm20",
+      "fi": "limppu",
+      "en": "sweet rye loaf",
+      "hint": "\"limp-poo\" — a soft, limp loaf"
+    }
+  ]
+}
