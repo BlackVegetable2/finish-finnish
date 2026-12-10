@@ -1,0 +1,125 @@
+{
+  "name": "School Supplies",
+  "cards": [
+    {
+      "id": "sp01",
+      "fi": "vihko",
+      "en": "notebook / exercise book",
+      "hint": "\"vih-ko\" — a very cool notebook"
+    },
+    {
+      "id": "sp02",
+      "fi": "kynä",
+      "en": "pen",
+      "hint": "\"kü-nä\" — a keen pen"
+    },
+    {
+      "id": "sp03",
+      "fi": "kumi",
+      "en": "eraser / rubber",
+      "hint": "\"koo-mee\" — gummy eraser: kumi is also rubber"
+    },
+    {
+      "id": "sp04",
+      "fi": "teroitin",
+      "en": "pencil sharpener",
+      "hint": "\"te-roi-tin\" — \"tear it in\" with the sharpener"
+    },
+    {
+      "id": "sp05",
+      "fi": "kansio",
+      "en": "folder",
+      "hint": "\"kan-si-o\" — kansi means cover, and a folder is covers"
+    },
+    {
+      "id": "sp06",
+      "fi": "sakset",
+      "en": "scissors",
+      "hint": "\"sak-set\" — scissors snip the sacks"
+    },
+    {
+      "id": "sp07",
+      "fi": "lyijykynä",
+      "en": "pencil",
+      "hint": "lyijy (lead) + kynä (pen) = lead pen"
+    },
+    {
+      "id": "sp08",
+      "fi": "värikynä",
+      "en": "colored pencil",
+      "hint": "väri (color) + kynä (pen)"
+    },
+    {
+      "id": "sp09",
+      "fi": "viivain",
+      "en": "ruler",
+      "hint": "viiva (line) + -in (tool) = a line tool"
+    },
+    {
+      "id": "sp10",
+      "fi": "liima",
+      "en": "glue",
+      "hint": "\"lee-mah\" — lime-green glue"
+    },
+    {
+      "id": "sp11",
+      "fi": "reppu",
+      "en": "backpack",
+      "hint": "\"rep-poo\" — a rep carries a backpack"
+    },
+    {
+      "id": "sp12",
+      "fi": "penaali",
+      "en": "pencil case",
+      "hint": "\"pe-naa-li\" — a pen alley: where the pens live"
+    },
+    {
+      "id": "sp13",
+      "fi": "kirja",
+      "en": "book",
+      "hint": "\"kir-yah\" — the same start as kirjoittaa (to write)"
+    },
+    {
+      "id": "sp14",
+      "fi": "oppikirja",
+      "en": "textbook",
+      "hint": "oppi (study) + kirja (book)"
+    },
+    {
+      "id": "sp15",
+      "fi": "paperi",
+      "en": "paper",
+      "hint": "\"pa-pe-ri\" — paper, nearly the same"
+    },
+    {
+      "id": "sp16",
+      "fi": "tussi",
+      "en": "marker / felt-tip pen",
+      "hint": "\"toos-si\" — a marker you toss in your bag"
+    },
+    {
+      "id": "sp17",
+      "fi": "laskin",
+      "en": "calculator",
+      "hint": "laskea (to count) + -in (tool)"
+    },
+    {
+      "id": "sp18",
+      "fi": "liitu",
+      "en": "chalk",
+      "hint": "\"lee-too\" — chalk leaves a light trail"
+    },
+    {
+      "id": "sp19",
+      "fi": "pulpetti",
+      "en": "school desk",
+      "hint": "\"pul-pet-ti\" — like a pulpit you sit at"
+    },
+    {
+      "id": "sp20",
+      "fi": "sivellin",
+      "en": "paintbrush",
+      "hint": "\"si-vel-lin\" — a silky, velvety brush"
+    }
+  ]
+}
