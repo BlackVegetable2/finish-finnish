@@ -1,0 +1,125 @@
+{
+  "name": "Christmas Things",
+  "cards": [
+    {
+      "id": "xt01",
+      "fi": "karkkikeppi",
+      "en": "candy cane",
+      "hint": "karkki (candy) + keppi (stick)"
+    },
+    {
+      "id": "xt02",
+      "fi": "lahja",
+      "en": "gift / present",
+      "hint": "\"lah-yah\" — \"la, yay!\" a present"
+    },
+    {
+      "id": "xt03",
+      "fi": "tonttulakki",
+      "en": "elf hat",
+      "hint": "tonttu (elf) + lakki (cap)"
+    },
+    {
+      "id": "xt04",
+      "fi": "joulusukka",
+      "en": "Christmas stocking",
+      "hint": "joulu (Christmas) + sukka (sock)"
+    },
+    {
+      "id": "xt05",
+      "fi": "joulukellot",
+      "en": "Christmas bells",
+      "hint": "joulu (Christmas) + kellot (bells / clocks)"
+    },
+    {
+      "id": "xt06",
+      "fi": "joulupallo",
+      "en": "bauble / Christmas ornament",
+      "hint": "joulu (Christmas) + pallo (ball)"
+    },
+    {
+      "id": "xt07",
+      "fi": "joulukuusi",
+      "en": "Christmas tree",
+      "hint": "joulu (Christmas) + kuusi (spruce, spelled like six)"
+    },
+    {
+      "id": "xt08",
+      "fi": "kynttilä",
+      "en": "candle",
+      "hint": "\"künt-ti-lä\" — kindle a candle"
+    },
+    {
+      "id": "xt09",
+      "fi": "jouluvalot",
+      "en": "Christmas lights",
+      "hint": "joulu (Christmas) + valot (lights)"
+    },
+    {
+      "id": "xt10",
+      "fi": "tähti",
+      "en": "star",
+      "hint": "\"täh-ti\" — \"ta-da!\" a star"
+    },
+    {
+      "id": "xt11",
+      "fi": "perinteinen koriste",
+      "en": "traditional decoration",
+      "hint": "perinne (tradition) → perinteinen (traditional) + koriste (decoration)"
+    },
+    {
+      "id": "xt12",
+      "fi": "himmeli",
+      "en": "straw mobile ornament",
+      "hint": "\"him-me-li\" — like Himmel, German for sky: it hangs overhead"
+    },
+    {
+      "id": "xt13",
+      "fi": "joulupukki",
+      "en": "Santa Claus",
+      "hint": "joulu (Christmas) + pukki (buck / goat)"
+    },
+    {
+      "id": "xt14",
+      "fi": "tonttu",
+      "en": "elf",
+      "hint": "\"tont-tu\" — a tiny tot of an elf"
+    },
+    {
+      "id": "xt15",
+      "fi": "poro",
+      "en": "reindeer",
+      "hint": "\"po-ro\" — a poor old reindeer pulling all night"
+    },
+    {
+      "id": "xt16",
+      "fi": "reki",
+      "en": "sleigh",
+      "hint": "\"re-ki\" — a rickety sleigh"
+    },
+    {
+      "id": "xt17",
+      "fi": "kranssi",
+      "en": "wreath",
+      "hint": "\"krans-si\" — like German Kranz, a wreath"
+    },
+    {
+      "id": "xt18",
+      "fi": "enkeli",
+      "en": "angel",
+      "hint": "\"en-ke-li\" — angel, with an extra i"
+    },
+    {
+      "id": "xt19",
+      "fi": "joululaulu",
+      "en": "Christmas carol",
+      "hint": "joulu (Christmas) + laulu (song), as in laulaa (to sing)"
+    },
+    {
+      "id": "xt20",
+      "fi": "joulukortti",
+      "en": "Christmas card",
+      "hint": "joulu (Christmas) + kortti (card)"
+    }
+  ]
+}
